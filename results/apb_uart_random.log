@@ -1,0 +1,277 @@
+# vsim -c -coverage -voptargs="+acc" -onfinish stop -wlf apb_uart_rx.wlf -l apb_uart_rx.log apb_work.apb_uart_top -do "apb_uart.do" "+UVM_TESTNAME=apb_uart_random_test" 
+# Start time: 17:00:44 on Dec 09,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.apb_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.apb_pkg(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.uart_if(fast)
+# Loading work.uart_cfg_pkg(fast)
+# Loading work.uart_tlm_pkg(fast)
+# Loading work.uart_agent_pkg(fast)
+# Loading work.apb_uart_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.apb_uart_top(fast)
+# Loading work.clk_rst_if(fast__2)
+# Loading work.uart_if(fast__2)
+# Loading work.apb_if(fast__2)
+# Loading work.apb_uart_rx(fast)
+# Loading work.receiver(fast)
+# Loading /home/eda/siemens/questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# do apb_uart.do
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test apb_uart_random_test...
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 600000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 600000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=00000000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 83550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 83550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 83550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 88650000: uvm_test_top.env.sb [RX_MATCH] UART 00 matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 89000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 89000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=00000000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 171550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 171550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 171550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 176650000: uvm_test_top.env.sb [RX_MATCH] UART 00 matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 177000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 177000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=10101010
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 259550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 259550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 259550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 264650000: uvm_test_top.env.sb [RX_MATCH] UART aa matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 265000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 265000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=01010101
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 347550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 347550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 347550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 352650000: uvm_test_top.env.sb [RX_MATCH] UART 55 matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 353000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 353000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=00000000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 435550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 435550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 435550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 440650000: uvm_test_top.env.sb [RX_MATCH] UART 00 matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 441000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 441000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=01111111
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 523550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 523550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 523550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 528650000: uvm_test_top.env.sb [RX_MATCH] UART 7f matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 529000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 529000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=11111010
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 611550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 611550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 611550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 616650000: uvm_test_top.env.sb [RX_MATCH] UART fa matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 617000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 617000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=10101010
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 699550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 699550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 699550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 704650000: uvm_test_top.env.sb [RX_MATCH] UART aa matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 705000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 705000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=10010000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 787550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 787550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 787550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 792650000: uvm_test_top.env.sb [RX_MATCH] UART 90 matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 793000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 793000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=11111111
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 875550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 875550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 875550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 880650000: uvm_test_top.env.sb [RX_MATCH] UART ff matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 881000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 881000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=00000000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 963550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 963550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 963550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 968650000: uvm_test_top.env.sb [RX_MATCH] UART 00 matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 969000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 969000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=01001110
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1051550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 1051550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1051550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 1056650000: uvm_test_top.env.sb [RX_MATCH] UART 4e matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1057000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 1057000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=11111101
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1139550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 1139550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1139550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 1144650000: uvm_test_top.env.sb [RX_MATCH] UART fd matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1145000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 1145000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=01001011
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1227550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 1227550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1227550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 1232650000: uvm_test_top.env.sb [RX_MATCH] UART 4b matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1233000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 1233000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=11111111
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1315550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 1315550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1315550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 1320650000: uvm_test_top.env.sb [RX_MATCH] UART ff matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1321000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 1321000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=10101010
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1403550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 1403550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1403550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 1408650000: uvm_test_top.env.sb [RX_MATCH] UART aa matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1409000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 1409000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=00100101
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1491550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 1491550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1491550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 1496650000: uvm_test_top.env.sb [RX_MATCH] UART 25 matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1497000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 1497000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=11110110
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1579550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 1579550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1579550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 1584650000: uvm_test_top.env.sb [RX_MATCH] UART f6 matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1585000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 1585000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=01010101
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1667550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 1667550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1667550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 1672650000: uvm_test_top.env.sb [RX_MATCH] UART 55 matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1673000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 1673000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=00000000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1755550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 1755550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 1755550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 1760650000: uvm_test_top.env.sb [RX_MATCH] UART 00 matched APB read
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 1761600000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../tb/apb_uart/apb_uart_test.sv(107) @ 1761600000: uvm_test_top [APB_UART_SUMMARY] checked=20 mismatches=0
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :  125
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [APB_UART_SUMMARY]     1
+# [Questa UVM]     2
+# [RNTST]     1
+# [RX_MATCH]    20
+# [TEST_DONE]     1
+# [UART_COVERAGE]    80
+# [UART_TX]    20
+# ** Note: $finish    : ../tb/apb_uart/apb_uart_top.sv(47)
+#    Time: 1761600 ns  Iteration: 61  Instance: /apb_uart_top
+# Break in Module apb_uart_top at ../tb/apb_uart/apb_uart_top.sv line 47
+# Stopped at ../tb/apb_uart/apb_uart_top.sv line 47
+# 0
+# End time: 17:00:48 on Dec 09,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
+
+=== Functional Coverage ===
+QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
+Start time: 17:00:49 on Dec 09,2026
+vcover report -cvg -details apb_uart_rx.ucdb 
+Coverage Report by instance with details
+
+=================================================================================
+=== Instance: /uart_tlm_pkg
+=== Design Unit: work.uart_tlm_pkg
+=================================================================================
+
+Covergroup Coverage:
+    Covergroups                      1        na        na   100.00%
+        Coverpoints/Crosses          1        na        na        na
+            Covergroup Bins          4         4         0   100.00%
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /uart_tlm_pkg/uart_tlm/uart_tlm_cov_grp         100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint rx_data_cov                            100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin rx_data_pat1                                    5          1          -    Covered              
+        bin rx_data_pat2                                    2          1          -    Covered              
+        bin rx_data_pat3                                    2          1          -    Covered              
+        bin rx_data_pat4                                    3          1          -    Covered              
+        default bin rx_data_others[37]                      1                     -    Occurred             
+        default bin rx_data_others[75]                      1                     -    Occurred             
+        default bin rx_data_others[78]                      1                     -    Occurred             
+        default bin rx_data_others[127]                     1                     -    Occurred             
+        default bin rx_data_others[144]                     1                     -    Occurred             
+        default bin rx_data_others[246]                     1                     -    Occurred             
+        default bin rx_data_others[250]                     1                     -    Occurred             
+        default bin rx_data_others[253]                     1                     -    Occurred             
+
+COVERGROUP COVERAGE:
+----------------------------------------------------------------------------------------------------------
+Covergroup                                             Metric       Goal       Bins    Status               
+                                                                                                         
+----------------------------------------------------------------------------------------------------------
+ TYPE /uart_tlm_pkg/uart_tlm/uart_tlm_cov_grp         100.00%        100          -    Covered              
+    covered/total bins:                                     4          4          -                      
+    missing/total bins:                                     0          4          -                      
+    % Hit:                                            100.00%        100          -                      
+    Coverpoint rx_data_cov                            100.00%        100          -    Covered              
+        covered/total bins:                                 4          4          -                      
+        missing/total bins:                                 0          4          -                      
+        % Hit:                                        100.00%        100          -                      
+        bin rx_data_pat1                                    5          1          -    Covered              
+        bin rx_data_pat2                                    2          1          -    Covered              
+        bin rx_data_pat3                                    2          1          -    Covered              
+        bin rx_data_pat4                                    3          1          -    Covered              
+        default bin rx_data_others[37]                      1                     -    Occurred             
+        default bin rx_data_others[75]                      1                     -    Occurred             
+        default bin rx_data_others[78]                      1                     -    Occurred             
+        default bin rx_data_others[127]                     1                     -    Occurred             
+        default bin rx_data_others[144]                     1                     -    Occurred             
+        default bin rx_data_others[246]                     1                     -    Occurred             
+        default bin rx_data_others[250]                     1                     -    Occurred             
+        default bin rx_data_others[253]                     1                     -    Occurred             
+
+TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
+
+Total Coverage By Instance (filtered view): 100.00%
+
+End time: 17:00:49 on Dec 09,2026, Elapsed time: 0:00:00
+Errors: 0, Warnings: 0

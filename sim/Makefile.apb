@@ -1,0 +1,34 @@
+.DEFAULT_GOAL := run
+.PHONY: compile run coverage
+
+VLIB ?= vlib
+VMAP ?= vmap
+VLOG ?= vlog
+VSIM ?= vsim
+VCOVER ?= vcover
+TEST ?= apb_uart_test
+LIB := apb_work
+TB := ../tb
+
+INCLUDES := +incdir+$(TB)/tlm +incdir+$(TB)/cfg +incdir+$(TB)/uart \
+            +incdir+$(TB)/apb +incdir+$(TB)/apb_uart
+
+SOURCES := ../inf/clk_rst_if.sv ../inf/uart_if.sv ../inf/apb_if.sv \
+           ../dut/receiver.v ../dut/apb_uart_rx.sv \
+           $(TB)/tlm/uart_tlm_pkg.sv $(TB)/cfg/uart_cfg_pkg.sv \
+           $(TB)/uart/uart_agent_pkg.sv $(TB)/apb/apb_pkg.sv \
+           $(TB)/apb_uart/apb_uart_pkg.sv $(TB)/apb_uart/apb_uart_top.sv
+
+compile:
+	@test -f modelsim.ini || $(VMAP) -c
+	@test -d $(LIB) || $(VLIB) $(LIB)
+	$(VMAP) $(LIB) $(LIB)
+	$(VLOG) -sv +cover=bcesft -work $(LIB) $(INCLUDES) $(SOURCES)
+
+run: compile
+	$(VSIM) -c -coverage -voptargs=+acc -onfinish stop \
+	    -wlf apb_uart_rx.wlf -l apb_uart_rx.log $(LIB).apb_uart_top \
+	    -do apb_uart.do +UVM_TESTNAME=$(TEST)
+
+coverage: run
+	$(VCOVER) dump apb_uart_rx.ucdb > apb_uart_rx_cov.log
