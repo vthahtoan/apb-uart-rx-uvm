@@ -48,7 +48,7 @@ module apb_uart_top;
   end
 
   initial begin
-    #2ms;
+    #30ms;
     `uvm_fatal("TEST_TIMEOUT", "APB UART test timed out")
   end
 endmodule

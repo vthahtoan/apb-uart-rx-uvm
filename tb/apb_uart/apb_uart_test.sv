@@ -3,7 +3,11 @@ class apb_uart_test extends uvm_test;
 
   apb_uart_env env;
   virtual apb_if vif;
-  bit [7:0] patterns[4] = '{8'h00, 8'hff, 8'h55, 8'haa};
+  bit [7:0] patterns[10] = '{
+    8'h00, 8'hff, 8'h55, 8'haa,
+    8'h01, 8'h80, 8'h7f, 8'hfe,
+    8'h0f, 8'hf0
+  };
   localparam int MAX_STATUS_POLLS = 64;
 
   protected bit randomize_data;

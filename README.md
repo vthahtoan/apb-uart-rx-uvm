@@ -6,10 +6,10 @@ This SystemVerilog/UVM project verifies an APB peripheral that receives UART fra
 
 | QuestaSim 2021.2_1, UVM 1.1d | Packets matched | `rx_data_cov` | UVM errors / fatals |
 | --- | ---: | ---: | ---: |
-| [Directed test](results/apb_uart_directed.log) | 4 / 4 | 100% (4 / 4 bins) | 0 / 0 |
-| [Constrained-random test](results/apb_uart_random.log) | 20 / 20 | 100% (4 / 4 bins) | 0 / 0 |
+| [Directed test](results/apb_uart_directed.log) | 10 / 10 | 100% (10 / 10 bins) | 0 / 0 |
+| [Constrained-random test](results/apb_uart_random.log) | 200 / 200 | 60% (6 / 10 bins) | 0 / 0 |
 
-Both logs include the functional coverage report at the end. The percentage measures the four explicit receive-data bins for `00`, `FF`, `55`, and `AA`.
+Both logs include the functional coverage report at the end. The directed test exercises all ten receive-data bins. The recorded random run hit six of those bins and matched all 200 packets.
 
 ## UART and APB interface
 
@@ -41,9 +41,11 @@ flowchart LR
 - The test polls `STATUS` and reads `RXDATA` through the APB agent. The APB monitor captures completed transfers, and the scoreboard compares successful `RXDATA` reads with the expected bytes.
 - SVA checks the APB setup-to-access transition, verifies that reading `STATUS` preserves pending data, and checks that reading `RXDATA` clears `RX_READY` when no new byte arrives on the same edge.
 
-**Directed test.** Send `00`, `FF`, `55`, and `AA`, then check each byte through APB.
+**Directed test.** Send `00`, `FF`, `55`, `AA`, `01`, `80`, `7F`, `FE`, `0F`, and `F0`. Read each byte back through APB.
 
-**Random test.** Send 20 constrained-random bytes and perform the same APB checks. Both tests also check the error response for an unmapped read and a write to `STATUS`.
+**Random test.** Send 200 constrained-random bytes and check each byte through APB.
+
+Both tests also check the error response for an unmapped read and a write to `STATUS`.
 
 ## Running the tests
 

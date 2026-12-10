@@ -3,7 +3,7 @@ class uart_cfg extends uvm_object;
   `uvm_object_utils(uart_cfg)
 
   virtual uart_if vif;
-  int unsigned num_packets = 20;
+  int unsigned num_packets = 200;
   bit inject_err = 0;
 
   // Test counters

@@ -1,6 +1,6 @@
 # vsim -c -coverage -voptargs="+acc" -onfinish stop -wlf apb_uart_rx.wlf -l apb_uart_rx.log apb_work.apb_uart_top -do "apb_uart.do" "+UVM_TESTNAME=apb_uart_test" 
-# Start time: 17:00:37 on Dec 09,2026
-# ** Note: (vsim-8009) Loading existing optimized design _opt
+# Start time: 14:23:16 on Dec 10,2026
+# ** Note: (vsim-3813) Design is being optimized due to module recompilation...
 # //  Questa Sim-64
 # //  Version 2021.2_1 linux_x86_64 May 15 2021
 # //
@@ -81,13 +81,49 @@
 # UVM_INFO ../tb/uart/uart_driver.sv(66) @ 347550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
 # UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 347550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
 # UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 352650000: uvm_test_top.env.sb [RX_MATCH] UART aa matched APB read
-# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 353600000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
-# UVM_INFO ../tb/apb_uart/apb_uart_test.sv(107) @ 353600000: uvm_test_top [APB_UART_SUMMARY] checked=4 mismatches=0
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 353000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 353000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=00000001
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 435550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 435550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 435550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 440650000: uvm_test_top.env.sb [RX_MATCH] UART 01 matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 441000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 441000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=10000000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 523550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 523550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 523550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 528650000: uvm_test_top.env.sb [RX_MATCH] UART 80 matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 529000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 529000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=01111111
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 611550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 611550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 611550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 616650000: uvm_test_top.env.sb [RX_MATCH] UART 7f matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 617000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 617000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=11111110
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 699550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 699550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 699550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 704650000: uvm_test_top.env.sb [RX_MATCH] UART fe matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 705000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 705000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=00001111
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 787550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 787550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 787550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 792650000: uvm_test_top.env.sb [RX_MATCH] UART 0f matched APB read
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 793000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 793000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=11110000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 875550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 875550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 875550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 880650000: uvm_test_top.env.sb [RX_MATCH] UART f0 matched APB read
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 881600000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../tb/apb_uart/apb_uart_test.sv(111) @ 881600000: uvm_test_top [APB_UART_SUMMARY] checked=10 mismatches=0
 # 
 # --- UVM Report Summary ---
 # 
 # ** Report counts by severity
-# UVM_INFO :   29
+# UVM_INFO :   65
 # UVM_WARNING :    0
 # UVM_ERROR :    0
 # UVM_FATAL :    0
@@ -95,21 +131,21 @@
 # [APB_UART_SUMMARY]     1
 # [Questa UVM]     2
 # [RNTST]     1
-# [RX_MATCH]     4
+# [RX_MATCH]    10
 # [TEST_DONE]     1
-# [UART_COVERAGE]    16
-# [UART_TX]     4
+# [UART_COVERAGE]    40
+# [UART_TX]    10
 # ** Note: $finish    : ../tb/apb_uart/apb_uart_top.sv(47)
-#    Time: 353600 ns  Iteration: 61  Instance: /apb_uart_top
+#    Time: 881600 ns  Iteration: 61  Instance: /apb_uart_top
 # Break in Module apb_uart_top at ../tb/apb_uart/apb_uart_top.sv line 47
 # Stopped at ../tb/apb_uart/apb_uart_top.sv line 47
 # 0
-# End time: 17:00:42 on Dec 09,2026, Elapsed time: 0:00:05
+# End time: 14:23:22 on Dec 10,2026, Elapsed time: 0:00:06
 # Errors: 0, Warnings: 0
 
 === Functional Coverage ===
 QuestaSim-64 vcover 2021.2_1 Coverage Utility 2021.05 May 15 2021
-Start time: 17:00:42 on Dec 09,2026
+Start time: 14:23:22 on Dec 10,2026
 vcover report -cvg -details apb_uart_rx.ucdb 
 Coverage Report by instance with details
 
@@ -121,23 +157,29 @@ Coverage Report by instance with details
 Covergroup Coverage:
     Covergroups                      1        na        na   100.00%
         Coverpoints/Crosses          1        na        na        na
-            Covergroup Bins          4         4         0   100.00%
+            Covergroup Bins         10        10         0   100.00%
 ----------------------------------------------------------------------------------------------------------
 Covergroup                                             Metric       Goal       Bins    Status               
                                                                                                          
 ----------------------------------------------------------------------------------------------------------
  TYPE /uart_tlm_pkg/uart_tlm/uart_tlm_cov_grp         100.00%        100          -    Covered              
-    covered/total bins:                                     4          4          -                      
-    missing/total bins:                                     0          4          -                      
+    covered/total bins:                                    10         10          -                      
+    missing/total bins:                                     0         10          -                      
     % Hit:                                            100.00%        100          -                      
     Coverpoint rx_data_cov                            100.00%        100          -    Covered              
-        covered/total bins:                                 4          4          -                      
-        missing/total bins:                                 0          4          -                      
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
         % Hit:                                        100.00%        100          -                      
-        bin rx_data_pat1                                    1          1          -    Covered              
-        bin rx_data_pat2                                    1          1          -    Covered              
-        bin rx_data_pat3                                    1          1          -    Covered              
-        bin rx_data_pat4                                    1          1          -    Covered              
+        bin all_zero                                        1          1          -    Covered              
+        bin all_one                                         1          1          -    Covered              
+        bin alternating_55                                  1          1          -    Covered              
+        bin alternating_aa                                  1          1          -    Covered              
+        bin lsb_only                                        1          1          -    Covered              
+        bin msb_only                                        1          1          -    Covered              
+        bin msb_clear                                       1          1          -    Covered              
+        bin lsb_clear                                       1          1          -    Covered              
+        bin low_nibble                                      1          1          -    Covered              
+        bin high_nibble                                     1          1          -    Covered              
 
 COVERGROUP COVERAGE:
 ----------------------------------------------------------------------------------------------------------
@@ -145,21 +187,27 @@ Covergroup                                             Metric       Goal       B
                                                                                                          
 ----------------------------------------------------------------------------------------------------------
  TYPE /uart_tlm_pkg/uart_tlm/uart_tlm_cov_grp         100.00%        100          -    Covered              
-    covered/total bins:                                     4          4          -                      
-    missing/total bins:                                     0          4          -                      
+    covered/total bins:                                    10         10          -                      
+    missing/total bins:                                     0         10          -                      
     % Hit:                                            100.00%        100          -                      
     Coverpoint rx_data_cov                            100.00%        100          -    Covered              
-        covered/total bins:                                 4          4          -                      
-        missing/total bins:                                 0          4          -                      
+        covered/total bins:                                10         10          -                      
+        missing/total bins:                                 0         10          -                      
         % Hit:                                        100.00%        100          -                      
-        bin rx_data_pat1                                    1          1          -    Covered              
-        bin rx_data_pat2                                    1          1          -    Covered              
-        bin rx_data_pat3                                    1          1          -    Covered              
-        bin rx_data_pat4                                    1          1          -    Covered              
+        bin all_zero                                        1          1          -    Covered              
+        bin all_one                                         1          1          -    Covered              
+        bin alternating_55                                  1          1          -    Covered              
+        bin alternating_aa                                  1          1          -    Covered              
+        bin lsb_only                                        1          1          -    Covered              
+        bin msb_only                                        1          1          -    Covered              
+        bin msb_clear                                       1          1          -    Covered              
+        bin lsb_clear                                       1          1          -    Covered              
+        bin low_nibble                                      1          1          -    Covered              
+        bin high_nibble                                     1          1          -    Covered              
 
 TOTAL COVERGROUP COVERAGE: 100.00%  COVERGROUP TYPES: 1
 
 Total Coverage By Instance (filtered view): 100.00%
 
-End time: 17:00:42 on Dec 09,2026, Elapsed time: 0:00:00
+End time: 14:23:22 on Dec 10,2026, Elapsed time: 0:00:00
 Errors: 0, Warnings: 0
