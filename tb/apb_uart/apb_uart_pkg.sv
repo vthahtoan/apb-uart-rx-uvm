@@ -15,4 +15,5 @@ package apb_uart_pkg;
   `include "apb_uart_sb.sv"
   `include "apb_uart_env.sv"
   `include "apb_uart_test.sv"
+  `include "apb_uart_err_test.sv"
 endpackage

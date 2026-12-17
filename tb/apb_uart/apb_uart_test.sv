@@ -12,14 +12,13 @@ class apb_uart_test extends uvm_test;
 
   protected bit randomize_data;
   protected int unsigned num_packets;
+  protected uart_cfg cfg;
 
   function new(string name, uvm_component parent);
     super.new(name, parent);
   endfunction
 
   function void build_phase(uvm_phase phase);
-    uart_cfg cfg;
-
     super.build_phase(phase);
     if (!uvm_config_db #(virtual apb_if)::get(this, "", "APB_VIF", vif))
       `uvm_fatal("NO_APB_VIF", "Missing APB interface")
@@ -27,6 +26,7 @@ class apb_uart_test extends uvm_test;
     cfg = uart_cfg::type_id::create("cfg");
     num_packets = randomize_data ? cfg.num_packets : $size(patterns);
     uvm_config_db #(uart_cfg)::set(this, "env.uart*", "cfg", cfg);
+    uvm_config_db #(uart_cfg)::set(this, "env.sb", "cfg", cfg);
     env = apb_uart_env::type_id::create("env", this);
   endfunction
 

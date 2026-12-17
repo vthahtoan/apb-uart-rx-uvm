@@ -3,6 +3,7 @@ class apb_uart_sb extends uvm_scoreboard;
 
   uvm_tlm_analysis_fifo #(uart_tlm) uart_fifo;
   uvm_tlm_analysis_fifo #(apb_item) apb_fifo;
+  uart_cfg cfg;
   int unsigned checked = 0;
   int unsigned mismatches = 0;
 
@@ -12,6 +13,8 @@ class apb_uart_sb extends uvm_scoreboard;
 
   function void build_phase(uvm_phase phase);
     super.build_phase(phase);
+    if (!uvm_config_db #(uart_cfg)::get(this, "", "cfg", cfg))
+      `uvm_fatal("NO_CFG", "Missing UART configuration")
     uart_fifo = new("uart_fifo", this);
     apb_fifo  = new("apb_fifo", this);
   endfunction
@@ -33,8 +36,14 @@ class apb_uart_sb extends uvm_scoreboard;
       checked++;
       if (actual.read_data !== {24'h0, expected.rx_data}) begin
         mismatches++;
-        `uvm_error("RX_MISMATCH",
-          $sformatf("Expected %02h, APB read %08h", expected.rx_data, actual.read_data))
+        if (cfg.inject_err && actual.read_data === {24'h0, (expected.rx_data ^ 8'hff)}) begin
+          `uvm_info("EXPECTED_RX_MISMATCH",
+            $sformatf("Injected reference %02h, APB read %08h", expected.rx_data, actual.read_data), UVM_LOW)
+        end
+        else begin
+          `uvm_error("RX_MISMATCH",
+            $sformatf("Expected %02h, APB read %08h", expected.rx_data, actual.read_data))
+        end
       end
       else begin
         `uvm_info("RX_MATCH", $sformatf("UART %02h matched APB read", expected.rx_data), UVM_LOW)

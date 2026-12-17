@@ -1,0 +1,193 @@
+vmap apb_work apb_work
+QuestaSim-64 vmap 2021.2_1 Lib Mapping Utility 2021.05 May 15 2021
+vmap apb_work apb_work 
+Modifying modelsim.ini
+vlog -sv +cover=bcesft -work apb_work +incdir+../tb/tlm +incdir+../tb/cfg +incdir+../tb/uart +incdir+../tb/apb +incdir+../tb/apb_uart ../inf/clk_rst_if.sv ../inf/uart_if.sv ../inf/apb_if.sv ../dut/receiver.v ../dut/apb_uart_rx.sv ../tb/tlm/uart_tlm_pkg.sv ../tb/cfg/uart_cfg_pkg.sv ../tb/uart/uart_agent_pkg.sv ../tb/apb/apb_pkg.sv ../tb/apb_uart/apb_uart_pkg.sv ../tb/apb_uart/apb_uart_top.sv
+QuestaSim-64 vlog 2021.2_1 Compiler 2021.05 May 15 2021
+Start time: 09:55:45 on Dec 17,2026
+vlog -sv "+cover=bcesft" -work apb_work "+incdir+../tb/tlm" "+incdir+../tb/cfg" "+incdir+../tb/uart" "+incdir+../tb/apb" "+incdir+../tb/apb_uart" ../inf/clk_rst_if.sv ../inf/uart_if.sv ../inf/apb_if.sv ../dut/receiver.v ../dut/apb_uart_rx.sv ../tb/tlm/uart_tlm_pkg.sv ../tb/cfg/uart_cfg_pkg.sv ../tb/uart/uart_agent_pkg.sv ../tb/apb/apb_pkg.sv ../tb/apb_uart/apb_uart_pkg.sv ../tb/apb_uart/apb_uart_top.sv 
+-- Compiling interface clk_rst_if
+-- Compiling interface uart_if
+-- Compiling interface apb_if
+-- Compiling module receiver
+-- Compiling module apb_uart_rx
+-- Compiling package uart_tlm_pkg
+-- Importing package mtiUvm.uvm_pkg (uvm-1.1d Built-in)
+** Note: (vlog-2286) ../tb/tlm/uart_tlm_pkg.sv(5): Using implicit +incdir+/home/eda/siemens/questasim/questasim/uvm-1.1d/../verilog_src/uvm-1.1d/src from import uvm_pkg
+-- Compiling package uart_cfg_pkg
+-- Compiling package uart_agent_pkg
+-- Importing package uart_tlm_pkg
+-- Importing package uart_cfg_pkg
+-- Compiling package apb_pkg
+-- Compiling package apb_uart_pkg
+-- Importing package uart_agent_pkg
+-- Importing package apb_pkg
+-- Compiling module apb_uart_top
+-- Importing package apb_uart_pkg
+
+Top level modules:
+	apb_uart_top
+End time: 09:55:46 on Dec 17,2026, Elapsed time: 0:00:01
+Errors: 0, Warnings: 0
+vsim -c -coverage -voptargs=+acc -onfinish stop \
+    -wlf apb_uart_rx.wlf -l apb_uart_rx.log apb_work.apb_uart_top \
+    -do apb_uart.do +UVM_TESTNAME=apb_uart_err_test
+Reading pref.tcl
+
+# 2021.2_1
+
+# vsim -c -coverage -voptargs="+acc" -onfinish stop -wlf apb_uart_rx.wlf -l apb_uart_rx.log apb_work.apb_uart_top -do "apb_uart.do" "+UVM_TESTNAME=apb_uart_err_test" 
+# Start time: 09:55:48 on Dec 17,2026
+# ** Note: (vsim-8009) Loading existing optimized design _opt
+# //  Questa Sim-64
+# //  Version 2021.2_1 linux_x86_64 May 15 2021
+# //
+# //  Copyright 1991-2021 Mentor Graphics Corporation
+# //  All Rights Reserved.
+# //
+# //  QuestaSim and its associated documentation contain trade
+# //  secrets and commercial or financial information that are the property of
+# //  Mentor Graphics Corporation and are privileged, confidential,
+# //  and exempt from disclosure under the Freedom of Information Act,
+# //  5 U.S.C. Section 552. Furthermore, this information
+# //  is prohibited from disclosure under the Trade Secrets Act,
+# //  18 U.S.C. Section 1905.
+# //
+# Loading sv_std.std
+# Loading work.apb_if(fast)
+# Loading mtiUvm.uvm_pkg(fast)
+# Loading work.apb_pkg(fast)
+# Loading work.clk_rst_if(fast)
+# Loading work.uart_if(fast)
+# Loading work.uart_cfg_pkg(fast)
+# Loading work.uart_tlm_pkg(fast)
+# Loading work.uart_agent_pkg(fast)
+# Loading work.apb_uart_pkg(fast)
+# Loading mtiUvm.questa_uvm_pkg(fast)
+# Loading work.apb_uart_top(fast)
+# Loading work.clk_rst_if(fast__2)
+# Loading work.uart_if(fast__2)
+# Loading work.apb_if(fast__2)
+# Loading work.apb_uart_rx(fast)
+# Loading work.receiver(fast)
+# Loading /home/eda/siemens/questasim/questasim/uvm-1.1d/linux_x86_64/uvm_dpi.so
+# do apb_uart.do
+# ----------------------------------------------------------------
+# UVM-1.1d
+# (C) 2007-2013 Mentor Graphics Corporation
+# (C) 2007-2013 Cadence Design Systems, Inc.
+# (C) 2006-2013 Synopsys, Inc.
+# (C) 2011-2013 Cypress Semiconductor Corp.
+# ----------------------------------------------------------------
+# 
+#   ***********       IMPORTANT RELEASE NOTES         ************
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_NO_DEPRECATED undefined.
+#   See http://www.eda.org/svdb/view.php?id=3313 for more details.
+# 
+#   You are using a version of the UVM library that has been compiled
+#   with `UVM_OBJECT_MUST_HAVE_CONSTRUCTOR undefined.
+#   See http://www.eda.org/svdb/view.php?id=3770 for more details.
+# 
+#       (Specify +UVM_NO_RELNOTES to turn off this notice)
+# 
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(277) @ 0: reporter [Questa UVM] QUESTA_UVM-1.2.3
+# UVM_INFO verilog_src/questa_uvm_pkg-1.2/src/questa_uvm_pkg.sv(278) @ 0: reporter [Questa UVM]  questa_uvm::init(+struct)
+# UVM_INFO @ 0: reporter [RNTST] Running test apb_uart_err_test...
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 600000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 600000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=00000000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 83550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(63) @ 83550000: uvm_test_top.env.uart.driver [INJECT_ERR] MESSAGE: modify rx_data
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 83550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 83550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 88650000: uvm_test_top.env.sb [EXPECTED_RX_MISMATCH] Injected reference ff, APB read 00000000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 89000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 89000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=11111111
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 171550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(63) @ 171550000: uvm_test_top.env.uart.driver [INJECT_ERR] MESSAGE: modify rx_data
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 171550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 171550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 176650000: uvm_test_top.env.sb [EXPECTED_RX_MISMATCH] Injected reference 00, APB read 000000ff
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 177000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 177000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=01010101
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 259550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(63) @ 259550000: uvm_test_top.env.uart.driver [INJECT_ERR] MESSAGE: modify rx_data
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 259550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 259550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 264650000: uvm_test_top.env.sb [EXPECTED_RX_MISMATCH] Injected reference aa, APB read 00000055
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 265000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 265000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=10101010
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 347550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(63) @ 347550000: uvm_test_top.env.uart.driver [INJECT_ERR] MESSAGE: modify rx_data
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 347550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 347550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 352650000: uvm_test_top.env.sb [EXPECTED_RX_MISMATCH] Injected reference 55, APB read 000000aa
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 353000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 353000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=00000001
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 435550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(63) @ 435550000: uvm_test_top.env.uart.driver [INJECT_ERR] MESSAGE: modify rx_data
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 435550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 435550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 440650000: uvm_test_top.env.sb [EXPECTED_RX_MISMATCH] Injected reference fe, APB read 00000001
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 441000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 441000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=10000000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 523550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(63) @ 523550000: uvm_test_top.env.uart.driver [INJECT_ERR] MESSAGE: modify rx_data
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 523550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 523550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 528650000: uvm_test_top.env.sb [EXPECTED_RX_MISMATCH] Injected reference 7f, APB read 00000080
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 529000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 529000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=01111111
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 611550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(63) @ 611550000: uvm_test_top.env.uart.driver [INJECT_ERR] MESSAGE: modify rx_data
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 611550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 611550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 616650000: uvm_test_top.env.sb [EXPECTED_RX_MISMATCH] Injected reference 80, APB read 0000007f
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 617000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 617000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=11111110
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 699550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(63) @ 699550000: uvm_test_top.env.uart.driver [INJECT_ERR] MESSAGE: modify rx_data
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 699550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 699550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 704650000: uvm_test_top.env.sb [EXPECTED_RX_MISMATCH] Injected reference 01, APB read 000000fe
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 705000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 705000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=00001111
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 787550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(63) @ 787550000: uvm_test_top.env.uart.driver [INJECT_ERR] MESSAGE: modify rx_data
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 787550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 787550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 792650000: uvm_test_top.env.sb [EXPECTED_RX_MISMATCH] Injected reference f0, APB read 0000000f
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 793000000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(51) @ 793000000: uvm_test_top.env.uart.driver [UART_TX] MESSAGE: receive packet with rx_data=11110000
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 875550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/uart/uart_driver.sv(63) @ 875550000: uvm_test_top.env.uart.driver [INJECT_ERR] MESSAGE: modify rx_data
+# UVM_INFO ../tb/uart/uart_driver.sv(66) @ 875550000: uvm_test_top.env.uart.driver [UART_COVERAGE] MESSAGE: triggering coverage sample
+# UVM_INFO ../tb/tlm/uart_tlm.sv(26) @ 875550000: reporter@@uart_tlm [UART_COVERAGE] MESSAGE: instantiate uart_tlm_cov_grp
+# UVM_INFO ../tb/apb_uart/apb_uart_sb.sv(40) @ 880650000: uvm_test_top.env.sb [EXPECTED_RX_MISMATCH] Injected reference 0f, APB read 000000f0
+# UVM_INFO verilog_src/uvm-1.1d/src/base/uvm_objection.svh(1267) @ 881600000: reporter [TEST_DONE] 'run' phase is ready to proceed to the 'extract' phase
+# UVM_INFO ../tb/apb_uart/apb_uart_test.sv(111) @ 881600000: uvm_test_top [APB_UART_SUMMARY] checked=10 mismatches=10
+# 
+# --- UVM Report Summary ---
+# 
+# ** Report counts by severity
+# UVM_INFO :   75
+# UVM_WARNING :    0
+# UVM_ERROR :    0
+# UVM_FATAL :    0
+# ** Report counts by id
+# [APB_UART_SUMMARY]     1
+# [EXPECTED_RX_MISMATCH]    10
+# [INJECT_ERR]    10
+# [Questa UVM]     2
+# [RNTST]     1
+# [TEST_DONE]     1
+# [UART_COVERAGE]    40
+# [UART_TX]    10
+# ** Note: $finish    : ../tb/apb_uart/apb_uart_top.sv(47)
+#    Time: 881600 ns  Iteration: 61  Instance: /apb_uart_top
+# Break in Module apb_uart_top at ../tb/apb_uart/apb_uart_top.sv line 47
+# Stopped at ../tb/apb_uart/apb_uart_top.sv line 47
+# 0
+# End time: 09:55:52 on Dec 17,2026, Elapsed time: 0:00:04
+# Errors: 0, Warnings: 0
